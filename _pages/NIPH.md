@@ -8,7 +8,7 @@ nav_order:
 ---
 ## Link to paper and code
 
-Click here for the <a href='https://arxiv.org/abs/2311.14427'>arxiv version</a> and here for the <a href='https://git.rwth-aachen.de/netsci/2024-disentangling-the-spectral-properties-of-the-hodge-laplacian'>code</a>! 
+[Published paper](https://doi.org/10.1109/ICASSP48485.2024.10446051) · [arXiv](https://arxiv.org/abs/2311.14427) · [Code](https://gitlab.git.nrw/rwth-netsci/2024-disentangling-the-spectral-properties-of-the-hodge-laplacian)
 
 ## Music version
 
