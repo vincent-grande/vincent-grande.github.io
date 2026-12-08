@@ -31,10 +31,9 @@ We live in times of unprecedented availability of complex high-dimensional biolo
 
 Acquiring these biological datasets is costly, and even after acquisition and publication, **many of their mysteries remain unsolved**, necessitating further method development.
 
-In both of these examples, the measurements are high-dimensional, noisy, and very challenging to analyze. Still, the relationships between measurement dimensions of individual genes or neurons are highly constrained by an intricate and complex biological programme. Thus, patterns start to emerge if we look at them beyond individual points: All points together approximate a **lower-dimensional gene expression manifold** encoding all possible gene developmental trajectories, or a **neural activation manifold** ([Gardner et al., **Nature** 2022](https://www.nature.com/articles/s41586-021-04268-7)) consisting of all possible patterns of neural activations.
+In both of these examples, the measurements are high-dimensional, noisy, and very challenging to analyze. Still, the relationships between measurement dimensions of individual genes or neurons are highly constrained by an intricate and complex biological programme. Thus, patterns start to emerge if we look at them beyond individual points: All points together approximate a **lower-dimensional gene expression manifold** encoding all possible gene developmental trajectories, or a **neural activation manifold** consisting of all possible patterns of neural activations.
 
 The **global geometry and topology** of these data can reflect biological organisation, from branching developmental trajectories and cyclic cellular programmes to periodic structure in neural representations. The position of individual points on these manifolds, in turn, reflects the current developmental state of a cell, the phase in a periodic biological programme, or more generally, the state of the underlying biological system and its relationship to other observed states. Often for interpreting biological processes, identifying the role of individual states is as important as quantifying the global structure in itself, yet the two are rarely connected: Topological Data Analysis provides the powerful language of topology to describe global shape, including the presence of loops, cavities, holes or components, yet often lacks a language to relate this to individual points, while standard manifold-learning methods investigate individual points and their relationships while being insensitive to global homology.
-
 
 ### Research contributions and current work
 
@@ -52,11 +51,9 @@ In joint work with Marina Meilă, I developed CIRCOL to select **scientifically 
 
 #### Connecting geometry to developmental biology
 
-I contributed to the mathematics of Hodge methods for **single-cell differentiation tree inference** in a collaboration with nephrologists and computational biologists for PHLOWER [\[6\]][phlower]. I continue to collaborate with the Kuppe Lab.
+I contributed to the mathematics of Hodge methods for **single-cell differentiation tree inference** in a collaboration with nephrologists and computational biologists for PHLOWER [\[6\]][phlower].
 
-### Future research programme
-
-My research programme aims to develop and understand interpretable geometric methods for complex data. I will divide my interdisciplinary programme into three main directions.
+### Research directions I find interesting
 
 1. **Foundations of Hodge Laplacian methods and beyond** (Mathematics and Geometry)
 2. **Geometry of single-cell data** (Biology and Applications)
